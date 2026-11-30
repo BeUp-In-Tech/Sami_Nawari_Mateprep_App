@@ -1,0 +1,12 @@
+{
+  "cmake.sourceDirectory": "/home/shamsulhaque/Documents/Office_Project/sami-nawari-daily-meal-and-grocery-app/linux",
+  "task.allowAutomaticTasks": true,
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
+}
